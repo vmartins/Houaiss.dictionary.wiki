@@ -1,3 +1,5 @@
+### Lista Geral de Reduções
+
 | ABREVIAÇÃO | DESCRIÇÃO |
 |---|---|
 |**a.** | antes de (datas) |
